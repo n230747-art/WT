@@ -1,0 +1,163 @@
+body{
+    background-color: #F4EFE6;
+    color:#493628;
+    font-family: Arial, sans-serif;
+    text-align:center;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+.logo{
+    font-size:28px;
+    color:#72563D;
+}
+nav a{
+    text-decoration:none;
+    color;#493628;
+    margin-left:25px;
+    font-size:16px;
+}
+#home{
+    padding:100px 10%;
+    min-height:75vh;
+}
+.welcome{
+    color:#A0805E;
+    letter-spacing:3px;
+    font-size:13px;
+}
+#home h1{
+    font-size:55px;
+    margin-top:20px;
+}
+#home h2{
+    color:#987653;
+    margin-top:12px;
+}
+#home.intro{
+    width:100%;
+    max-width:550px;
+    line-height:1.8;
+    margin-top:20px;
+    color:#705D48;
+    text-align:center;
+    margin-left:auto;
+    maring-right:auto;
+   
+}
+.btn{
+    display:inline-block;
+    background-color:#72563D;
+    color:white;
+    text-decoration:none;
+    padding:14px 25px;
+    margin-top:25px;
+    border-radius:6px;
+}
+
+
+/* About Me Section */
+
+#about {
+    background-color: #E8DDCC;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* About heading */
+
+#about h2 {
+    font-size: 35px;
+    color: #493628;
+    margin-bottom: 25px;
+}
+
+/* About paragraphs */
+
+#about p {
+    max-width: 650px;
+    margin: 15px auto;
+    color: #705D4B;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Education details */
+
+.details {
+    margin-top: 30px;
+}
+
+.details h3 {
+    color: #72563D;
+    margin-top: 20px;
+    font-size: 20px;
+}
+#skills {
+    background-color: #F4EFE6;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#skills h2 {
+    font-size: 35px;
+    color: #493628;
+    margin-bottom: 15px;
+}
+
+.skills-intro {
+    color: #705D4B;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: #E8DDCC;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.skill-card h3 {
+    color: #72563D;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #705D4B;
+}
+#contact {
+    background-color: #E8DDCC;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 35px;
+    color: #493628;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    color: #705D4B;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.thank-you {
+    margin-top: 30px;
+    font-weight: bold;
+}
